@@ -13,6 +13,7 @@ set_target_properties(wxl-formats PROPERTIES
     CXX_STANDARD_REQUIRED ON
     MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
 target_compile_features(wxl-formats PUBLIC cxx_std_20)
+set_target_properties(wxl-formats PROPERTIES EXPORT_NAME formats)
 target_include_directories(wxl-formats PUBLIC
     "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>" "$<INSTALL_INTERFACE:include>")
 
@@ -26,6 +27,7 @@ set_target_properties(wxl-formats-corpus PROPERTIES
 target_include_directories(wxl-formats-corpus PUBLIC
     "$<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}>" "$<INSTALL_INTERFACE:.>")
 target_link_libraries(wxl-formats-corpus PUBLIC wxl-formats)
+set_target_properties(wxl-formats-corpus PROPERTIES EXPORT_NAME formats-corpus)
 
 include(GNUInstallDirs)
 install(TARGETS wxl-formats wxl-formats-corpus EXPORT wxl-formats ARCHIVE DESTINATION lib)
