@@ -1,7 +1,7 @@
 # wxl-formats
 
 Readers of the files newer clients ship, shared by the WarcraftXL format extensions: a static library
-built against the WarcraftXL SDK 1.3 (x86).
+built against the WarcraftXL SDK 1.2 (x86).
 
 | Header | What |
 |---|---|
